@@ -1,3 +1,2 @@
 ## Project Journey
 
-[Idea Casting]
