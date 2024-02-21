@@ -1,5 +1,5 @@
 ## Project Journey
-***
+
 ### Foundations
 
 * [[Brainstorm]]
