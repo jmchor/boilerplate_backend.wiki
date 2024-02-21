@@ -1,2 +1,7 @@
 ## Project Journey
-[[Setting Up the Server]]
+* [[Brainstorm]]
+* [[Wireframes]]
+
+
+* [[Setting Up the Server]]
+
