@@ -9,4 +9,5 @@
 ### Backend Structure Setup
 
 * [[Setting Up the Server]]
+* [[Resolvers]]
 
