@@ -2,7 +2,6 @@
 
 ### Foundations
 
-* [[Brainstorm]]
 * [[Wireframes]]
 * [[Processes Flowcharts]]
 
