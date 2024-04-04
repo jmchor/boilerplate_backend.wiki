@@ -9,4 +9,5 @@
 
 * [[Setting Up the Server]]
 * [[Resolvers]]
+* [[Install Commands]]
 
